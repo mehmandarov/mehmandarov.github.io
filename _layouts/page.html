@@ -13,7 +13,7 @@ layout: default
             {% endif %}
             <h1 class="subpage__title hero__title--gradient">{{ page.title }}</h1>
             {% if page.description %}
-            <p class="subpage__lead">{{ page.description }}</p>
+            <p class="subpage__lead">{{ page.description | newline_to_br }}</p>
             {% endif %}
             {% if page.badges %}
             {% include credential-badges.html class="subpage__creds" %}

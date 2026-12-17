@@ -1,7 +1,9 @@
 ---
 title: Rustam Mehmandarov
 layout: page
-description: "PhD in Computer Science (AI, Data Integration, and Knowledge Representation). Senior technologist & architect building business-critical systems across cloud, architecture, AI, and security."
+description: |
+  PhD in Computer Science – AI, data integration, and knowledge representation.
+  Senior technologist & architect building business-critical systems across cloud, architecture, AI, and security.
 eyebrow: "Open to talks, advising & collaborations"
 hero_image: true
 badges: true
