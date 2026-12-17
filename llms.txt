@@ -1,6 +1,8 @@
 # Rustam Mehmandarov
 
-> Personal blog of Rustam Mehmandarov — a passionate computer scientist. Articles about technology, Java, Jakarta EE, cloud, automation, and software engineering, in English and Norwegian.
+> Rustam Mehmandarov is a computer scientist, PhD, senior technologist, and architect. His doctoral research focuses on AI, data integration, and knowledge representation. He holds a PhD, MSc, and BSc in Computer Science from the University of Oslo, and builds business-critical systems across cloud, architecture, AI, and security.
+
+This is Rustam's personal blog, with articles about technology, Java, Jakarta EE, cloud, automation, and software engineering in English and Norwegian.
 
 This site is a personal blog. Content is licensed for human reading; please respect the crawler rules in /robots.txt before using any content for AI training.
 
