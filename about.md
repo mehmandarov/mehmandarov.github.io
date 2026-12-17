@@ -1,7 +1,7 @@
 ---
 title: Rustam Mehmandarov
 layout: page
-description: "Senior technologist & architect. I build business-critical systems that keep working – across cloud, architecture, AI, and security – and speak about it worldwide."
+description: "PhD in Computer Science (AI, Data Integration, and Knowledge Representation). Senior technologist & architect building business-critical systems across cloud, architecture, AI, and security."
 eyebrow: "Open to talks, advising & collaborations"
 hero_image: true
 badges: true
@@ -39,7 +39,7 @@ cards:
     text: "Lead organiser of GDG Cloud Oslo. Former javaBin board member, JavaZone leader, and co-founder of the Arctic IoT Challenge. Working with GDGs and JUGs worldwide."
   - icon: "graduation-cap"
     title: "Background"
-    text: "BSc & MSc in Computer Science from the University of Oslo, and two decades building business-critical systems that keep working over time."
+    text: "PhD in Computer Science (AI, Data Integration, and Knowledge Representation), and MSc & BSc in Computer Science – all from the University of Oslo. Two decades building business-critical systems that keep working over time."
   - icon: "language"
     title: "Outside tech"
     text: "Working out, exploring natural languages (fluent in Norwegian, English, Russian, and Azerbaijani – plus a few more), and coding for fun."
